@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai05\\lienketcsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\lienketcsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai05\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai05\\addin4_bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\addin4_bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai05\\addin4_bai05.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\addin4_bai05.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai05\\addin4_bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\addin4_bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai05\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai05\\bai05.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai05\\bai05.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai06.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai06.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai04.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai04.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai03.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai03.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai02.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai02.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai01.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai01.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\bth4_24520248_tranthanhdan\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|c:\\users\\thanh_cynpday\\source\\repos\\bth4_24520248_tranthanhdan\\bth4_24520248_tranthanhdan\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B6679B7A-1AC7-4DD4-99D9-743B6791A570}|BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan.csproj|solutionrelative:bth4_24520248_tranthanhdan\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BAI05.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:08:12.624Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BAI05.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\BAI05.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswDwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:20:03.45Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LienKetCSDL.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\LienKetCSDL.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\LienKetCSDL.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\LienKetCSDL.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\LienKetCSDL.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:28:14.855Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddIn4_Bai05.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:04:35.586Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddIn4_Bai05.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T07:02:47.572Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddIn4_Bai05.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\AddIn4_Bai05.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA8wCQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T07:03:10.119Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BAI06.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI06.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI06.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI06.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI06.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwNUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:54:59.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BAI05.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\BAI05.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI05\\BAI05.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI05\\BAI05.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI05\\BAI05.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:20:09.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\Program.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\Program.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\Program.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:14:30.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BAI06.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI06.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI06.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI06.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI06.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:22:48.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BAI03.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI03.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI03.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI03.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI03.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:36:34.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BAI03.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI03.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI03.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI03.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI03.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:34:06.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BAI03.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI03.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI03.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI03.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI03.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:22:51.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BAI06.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI06.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI06.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI06.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI06.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:50:08.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BAI04.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI04.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI04.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI04.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI04.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAuwJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:12:36.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BAI04.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI04.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI04.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI04.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI04.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:53:43.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BAI04.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI04.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI04.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI04.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI04.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:25:55.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BAI02.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI02.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI02.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI02.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI02.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:01:52.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BAI01.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI01.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI01.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI01.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI01.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:39:37.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BAI02.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI02.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI02.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI02.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI02.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:05:26.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BAI01.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI01.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI01.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI01.cs [Design]",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI01.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:22:29.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BAI01.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI01.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI01.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI01.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI01.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:24:01.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BAI02.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI02.Designer.cs",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\BAI02.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\BAI02.Designer.cs",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\BAI02.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T01:56:03.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "BTH4_24520248_TranThanhDan\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\thanh_cynpday\\source\\repos\\BTH4_24520248_TranThanhDan\\BTH4_24520248_TranThanhDan\\Properties\\Resources.resx",
+              "RelativeToolTip": "BTH4_24520248_TranThanhDan\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T03:38:59.219Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
